@@ -218,10 +218,6 @@ I am a full-stack software engineer focused on building maintainable web applica
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=ArtemZhyto&amp;bg_color=0D1117&amp;color=C9D1D9&amp;line=58D6C7&amp;point=E6EDF3&amp;area=true&amp;area_color=155E75&amp;hide_border=true&amp;custom_title=Contribution%20Activity" width="100%" alt="GitHub contribution activity" />
-</p>
-
-<p align="center">
   <img src="https://github-readme-stats-one.vercel.app/api/top-langs/?username=ArtemZhyto&amp;layout=compact&amp;langs_count=8&amp;hide_border=true&amp;bg_color=0D1117&amp;title_color=58D6C7&amp;text_color=C9D1D9&amp;custom_title=Repository%20Languages" width="55%" alt="Languages used in visible repositories" />
 </p>
 
