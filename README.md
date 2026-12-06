@@ -221,14 +221,10 @@ I am a full-stack software engineer focused on building maintainable web applica
   <img src="https://github-readme-stats-one.vercel.app/api/top-langs/?username=ArtemZhyto&amp;layout=compact&amp;langs_count=8&amp;hide_border=true&amp;bg_color=0D1117&amp;title_color=58D6C7&amp;text_color=C9D1D9&amp;custom_title=Repository%20Languages" width="55%" alt="Languages used in visible repositories" />
 </p>
 
-<details>
-  <summary>Contribution visualization</summary>
-  <br />
-  <p align="center">
-    <img src="https://raw.githubusercontent.com/ArtemZhyto/ArtemZhyto/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Contribution snake animation" />
-  </p>
-</details>
-
+<p align="center">
+  <img src="https://raw.githubusercontent.com/ArtemZhyto/ArtemZhyto/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Contribution snake animation" />
+</p>
+  
 ---
 
 ## Connect
